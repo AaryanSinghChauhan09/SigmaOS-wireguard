@@ -1,6 +1,6 @@
 ---
 name: sigmaos-wireguard-maintenance
-description: Maintain SigmaOS-wireguard (component): SigmaOS integration component
+description: "Maintain SigmaOS-wireguard (component): SigmaOS integration component"
 ---
 
 # SigmaOS-wireguard Maintenance & Parity Skill

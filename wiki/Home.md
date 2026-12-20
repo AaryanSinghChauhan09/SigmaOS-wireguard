@@ -1,6 +1,6 @@
 # SigmaOS-wireguard
 
-SigmaOS integration component
+SigmaOS WireGuard CLI — thin front-end over the `SigmaOS-wireguard` library.
 
 ## Overview
 

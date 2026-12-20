@@ -2,7 +2,7 @@
 name = "SigmaOS-wireguard"
 kind = "component"
 version = "0.1.0"
-description = "SigmaOS integration component"
+description = "SigmaOS WireGuard CLI — thin front-end over the `SigmaOS-wireguard` library"
 
 [consolidation]
 status = "consolidated"

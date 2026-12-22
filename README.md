@@ -1,27 +1,36 @@
 # SigmaOS-wireguard
 
-SigmaOS integration component.
+> SigmaOS WireGuard CLI — thin front-end over the `SigmaOS-wireguard` library
 
-## Features
+Manages WireGuard tunnels for SigmaOS: interface up/down, peer/status
+inspection, and tunnel listing.
 
-- Configuration management
-- Tool integration
+## Details
+
+- **Kind:** binary + library (`SigmaOS-wireguard`)
+- **Language:** Rust
+- **Maturity:** implemented — see `COMPONENT.toml` (`status: consolidated`)
+- **License:** GPL-3.0-or-later
 
 ## Build & Test
 
 ```sh
-cargo build
+cargo build --release
 cargo test
 cargo clippy -- -D warnings
 cargo fmt --check
 ```
 
-## License
+## Usage
 
-GPL-3.0-or-later
+```sh
+sigmaos-wireguard <status|version|show|down>
+sigmaos-wireguard tunnels     # list configured tunnels
+sigmaos-wireguard --help
+```
 
 ## See Also
 
-- [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector & registry
-- [SigmaOS-meta](https://github.com/AaryanSinghChauhan09/SigmaOS-meta) — fleet status & agent guide
-- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — bootable images + installers
+- [SigmaOS-openvpn](https://github.com/AaryanSinghChauhan09/SigmaOS-openvpn)
+- [SigmaOS-tailscale](https://github.com/AaryanSinghChauhan09/SigmaOS-tailscale)
+- [SigmaOS-network-config](https://github.com/AaryanSinghChauhan09/SigmaOS-network-config)

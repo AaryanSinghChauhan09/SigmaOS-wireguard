@@ -3,6 +3,6 @@ name = "SigmaOS-wireguard"
 version = "0.1.0"
 edition = "2024"
 license = "GPL-3.0-or-later"
-description = "SigmaOS wireguard component"
+description = "SigmaOS WireGuard CLI — thin front-end over the `SigmaOS-wireguard` library"
 
 [dependencies]

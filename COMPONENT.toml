@@ -3,6 +3,7 @@ name = "SigmaOS-wireguard"
 kind = "component"
 version = "0.1.0"
 description = "SigmaOS WireGuard CLI — thin front-end over the `SigmaOS-wireguard` library"
+language = "rust"
 license = "GPL-3.0-or-later"
 
 [consolidation]

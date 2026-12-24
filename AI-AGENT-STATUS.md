@@ -7,12 +7,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-wireguard
-- **Description:** SigmaOS WireGuard CLI — thin front-end over the `SigmaOS-wireguard` library
+- **Description:** WireGuard CLI — thin front-end over the `SigmaOS-wireguard` library
 - **Implementation:** Rust — 2 source file(s), ~322 LOC + 1 shell script(s), ~76 LOC
 - **Language:** rust · **Maturity:** Consolidated
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: expand stub docs/README.md with wiki pointer (2026-12-23)
-- **Working tree:** 2 uncommitted change(s)
+- **Last commit:** skills: add Kali Linux benchmarks to parity skill (2026-12-24)
+- **Working tree:** 4 uncommitted change(s)
 
 ## Connection status
 
